@@ -3,7 +3,7 @@ Portal institucional desenvolvido como Avaliação Somativa da Unidade Curricula
 
 🔗 Links Oficiais do Projeto
 Repositório GitHub: https://github.com/yagomx25/technova-solutions
-Portal Publicado (GitHub Pages): https://github.io
+Portal Publicado (GitHub Pages): https://yagomx25.github.io/TECHNOVA--SOLUTIONS/
 📂 Estrutura de Arquivos
 index.html — Marcação semântica com 6 seções principais, formulário acessível, tabela comparativa e SVG inline.
 css/style.css — Estilização responsiva com Flexbox, CSS Grid, variáveis CSS (:root) e animações suaves.
