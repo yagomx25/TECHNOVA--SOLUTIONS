@@ -12,7 +12,7 @@
   <header>
     <div class="logo">
       <a href="#topo" aria-label="Página inicial da TechNova Solutions">
-        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://w3.org" aria-hidden="true">
           <rect width="36" height="36" rx="8" fill="#0F172A"/>
           <path d="M10 12H26M18 12V25M12 20L18 25L24 20" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -198,30 +198,80 @@
       </div>
     </section>
 
-    <section id="contato">
+        <section id="contato">
       <h2>Entre em Contato</h2>
-      <p>Solicite uma avaliação gratuita com nossos arquitetos de soluções.</p>
-      <form action="#contato" method="post">
-        <div>
-          <label for="nome">Nome Completo:</label>
-          <input type="text" id="nome" name="nome" required>
+      <p class="contato-subtitulo">Solicite uma avaliação gratuita com nossos arquitetos de soluções.</p>
+
+      <div class="contato-grid">
+        <div class="contato-card">
+          <h3>Envie sua Mensagem Corporativa</h3>
+          <form action="#contato" method="post" class="form-corporativo">
+            <div class="campo-grupo">
+              <label for="nome">Nome Completo *</label>
+              <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="email">E-mail Institucional *</label>
+              <input type="email" id="email" name="email" placeholder="seu.nome@empresa.com.br" required>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="telefone">Telefone / WhatsApp *</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(18) 99999-9999" required>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="assunto">Assunto do Atendimento *</label>
+              <select id="assunto" name="assunto" required>
+                <option value="" disabled selected>Selecione um assunto...</option>
+                <option value="cloud">Computação em Nuvem (NovaCloud)</option>
+                <option value="ia">Inteligência Artificial (NovaMind AI)</option>
+                <option value="cyber">Cibersegurança (NovaShield)</option>
+                <option value="comercial">Orçamento &amp; Planos Corporativos</option>
+              </select>
+            </div>
+
+            <div class="campo-grupo">
+              <label for="mensagem">Mensagem Detalhada *</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva as necessidades tecnológicas da sua empresa..." required></textarea>
+            </div>
+
+            <div class="campo-checkbox">
+              <input type="checkbox" id="lgpd" name="lgpd" required>
+              <label for="lgpd">Li e concordo com a Política de Privacidade e tratamento de dados (LGPD).</label>
+            </div>
+
+            <button type="submit" class="btn-enviar-azul">Enviar</button>
+          </form>
         </div>
-        <div>
-          <label for="email">E-mail Corporativo:</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div>
-          <label for="mensagem">Mensagem:</label>
-          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-        </div>
-        <button type="submit">Enviar Solicitação</button>
-      </form>
+
+        <aside class="contato-card contato-info">
+          <h3>Central de Atendimento &amp; Sede</h3>
+          
+          <div class="info-detalhes">
+            <p><strong>TechNova Solutions Tecnologia Ltda.</strong></p>
+            <p>Rua Dézio Degrande, 100 - Jardim américa, Osvaldo Cruz - SP, CEP 17700-000</p>
+            <p><strong>E-mail:</strong> <a href="mailto:yagosolutions@technova.com.br">yagosolutions@technova.com.br</a></p>
+            <p><strong>Telefone:</strong> (18) 1234-5678</p>
+            <p><strong>Atendimento:</strong> Segunda a Sexta, das 08h às 18h</p>
+          </div>
+
+          <div class="mapa-container">
+            <iframe 
+              title="Mapa de localização da sede em Osvaldo Cruz - SP"
+              src="https://openstreetmap.org" 
+              loading="lazy">
+            </iframe>
+          </div>
+        </aside>
+      </div>
     </section>
   </main>
 
   <footer>
     <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
-    <a href="#topo">Voltar ao topo</a>
+    <a href="#topo">Voltar ao topo &uarr;</a>
   </footer>
 
 </body>
